@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Homepage Images -->
+  <url>
+    <loc>https://your-domain.com/</loc>
+    <lastmod>2024-01-15T10:00:00+00:00</lastmod>
+    
+    <image:image>
+      <image:loc>https://your-domain.com/images/hotel-ai-dashboard-analytics.webp</image:loc>
+      <image:caption>AI-powered hotel dashboard showing real-time analytics, guest satisfaction metrics, and operational insights for hotel management teams</image:caption>
+      <image:title>Hotel AI Dashboard - Real-time Analytics &amp; Performance Metrics</image:title>
+      <image:license>https://your-domain.com/image-license</image:license>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://your-domain.com/images/luxury-hotel-lobby-ai-concierge.webp</image:loc>
+      <image:caption>Modern luxury hotel lobby equipped with AI-powered concierge system providing seamless guest experiences and automated check-in processes</image:caption>
+      <image:title>Luxury Hotel Lobby with AI Concierge System</image:title>
+      <image:license>https://your-domain.com/image-license</image:license>
+    </image:image>
+  </url>
+
+  <!-- Services Page Images -->
+  <url>
+    <loc>https://your-domain.com/services</loc>
+    <lastmod>2024-01-15T10:00:00+00:00</lastmod>
+    
+    <image:image>
+      <image:loc>https://your-domain.com/images/ai-voice-caller-hotel-reception.webp</image:loc>
+      <image:caption>Hotel reception staff utilizing AI voice calling system for enhanced guest communication and streamlined reservation management</image:caption>
+      <image:title>AI Voice Caller System for Hotel Operations</image:title>
+      <image:license>https://your-domain.com/image-license</image:license>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://your-domain.com/images/hotel-guest-service-automation.webp</image:loc>
+      <image:caption>Hotel customer service team leveraging AI automation tools to provide 24/7 guest support and personalized hospitality experiences</image:caption>
+      <image:title>AI-Powered Guest Service Automation for Hotels</image:title>
+      <image:license>https://your-domain.com/image-license</image:license>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://your-domain.com/images/smart-hotel-check-in-booking-system.webp</image:loc>
+      <image:caption>Modern hotel check-in process featuring AI-powered booking system with automated room assignments and digital guest registration</image:caption>
+      <image:title>Smart Hotel Check-in &amp; Booking Management System</image:title>
+      <image:license>https://your-domain.com/image-license</image:license>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://your-domain.com/images/ai-resume-screening-hotel-recruitment.webp</image:loc>
+      <image:caption>Hotel HR manager using advanced AI resume filtering system for efficient hospitality recruitment and talent acquisition</image:caption>
+      <image:title>AI Resume Screening System for Hotel Recruitment</image:title>
+      <image:license>https://your-domain.com/image-license</image:license>
+    </image:image>
+  </url>
+
+  <!-- About Page Images -->
+  <url>
+    <loc>https://your-domain.com/about</loc>
+    <lastmod>2024-01-15T10:00:00+00:00</lastmod>
+    
+    <image:image>
+      <image:loc>https://your-domain.com/images/exotic-creations-hotel-ai-solutions.webp</image:loc>
+      <image:caption>Exotic Creations team developing innovative AI solutions for hotel industry automation, guest experience enhancement, and operational efficiency</image:caption>
+      <image:title>Exotic Creations - Hotel AI Solutions Development Team</image:title>
+      <image:license>https://your-domain.com/image-license</image:license>
+    </image:image>
+  </url>
+
+  <!-- Contact Page Images -->
+  <url>
+    <loc>https://your-domain.com/contact</loc>
+    <lastmod>2024-01-15T10:00:00+00:00</lastmod>
+    
+    <image:image>
+      <image:loc>https://your-domain.com/images/hotel-ai-consultation-meeting.webp</image:loc>
+      <image:caption>Professional consultation meeting for hotel AI implementation, discussing automation strategies and guest experience optimization</image:caption>
+      <image:title>Hotel AI Consultation &amp; Implementation Planning</image:title>
+      <image:license>https://your-domain.com/image-license</image:license>
+    </image:image>
+  </url>
+
+</urlset>

@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Image sitemap
+Sitemap: https://your-domain.com/image-sitemap.xml
+Sitemap: https://your-domain.com/sitemap.xml
+
+# Specific crawling instructions for images
+Allow: /images/
+Allow: /_next/static/media/
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
